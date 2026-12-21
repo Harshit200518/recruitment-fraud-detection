@@ -1,0 +1,7 @@
+text_columns = [
+    "title",
+    "company_profile",
+    "description",
+    "requirements",
+    "benefits"
+]
